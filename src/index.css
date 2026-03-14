@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer utilities {
+  /* Vertical text for side labels */
+  .text-vertical {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+  }
+
+  /* Hero shoe image blend mode */
+  .hero-image-blend {
+    mix-blend-mode: multiply;
+  }
+
+  .dark .hero-image-blend {
+    mix-blend-mode: lighten;
+  }
+
+  /* Tilt hover animation */
+  .hover-tilt {
+    transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .hover-tilt:hover {
+    transform: translateY(-10px) rotate(-2deg) scale(1.02);
+  }
+}
